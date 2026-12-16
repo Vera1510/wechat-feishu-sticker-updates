@@ -6,23 +6,25 @@
 
 | 安装包 | 适用电脑 | 更新方式 |
 | --- | --- | --- |
-| **[下载 Mac 1.5.8 体验版](https://github.com/Vera1510/wechat-feishu-sticker-updates/releases/download/mac-preview-v1.5.8/sticker-pocket-mac-universal-1.5.8-preview.zip)** | macOS 13 及以上，Apple 芯片和 Intel 通用 | 手动安装 · [版本说明和校验值](https://github.com/Vera1510/wechat-feishu-sticker-updates/releases/tag/mac-preview-v1.5.8) |
+| **[下载 Mac 1.5.9 体验版](https://github.com/Vera1510/wechat-feishu-sticker-updates/releases/download/mac-preview-v1.5.9/sticker-pocket-mac-universal-1.5.9-preview.zip)** | macOS 13 及以上，Apple 芯片和 Intel 通用 | 手动安装 · [版本说明和校验值](https://github.com/Vera1510/wechat-feishu-sticker-updates/releases/tag/mac-preview-v1.5.9) |
 | **[下载 Windows 1.5.0](https://github.com/Vera1510/wechat-feishu-sticker-updates/releases/download/windows-x64-v1.5.0/sticker-pocket-windows-x64-1.5.0.zip)** | Windows 10 / 11 x64 | 支持自动更新 · [版本说明和校验值](https://github.com/Vera1510/wechat-feishu-sticker-updates/releases/tag/windows-x64-v1.5.0) |
 
 请直接点上表的下载链接，无需注册 GitHub。**Code → Download ZIP** 不含应用。飞书「＋」入口需所在组织开通，安装程序不会自动获得入口权限。
 
 ## Mac 首次安装
 
-**1.5.8 是手动安装体验版，使用临时签名，未经 Apple 公证。** macOS 或公司设备策略可能阻止打开，请遵守设备安全要求，遇到拦截请联系管理员。
+1.5.9 新增微信浅色和深色面板自动识别，无需更改系统外观。浅色取图通过了离线测试，实机全流程仍待确认。使用 [1.5.8](https://github.com/Vera1510/wechat-feishu-sticker-updates/releases/tag/mac-preview-v1.5.8) 正常的用户可以保留原版。
+
+**1.5.9 是手动安装体验版，使用临时签名，未经 Apple 公证。** macOS 或公司设备策略可能阻止打开，请遵守设备安全要求，遇到拦截请联系管理员。
 
 1. **安装。** 解压，把「搜表情.app」拖到「应用程序」，双击打开一次。确认设置中已勾选「登录 Mac 后自动启动」。
 2. **授权。** 在「隐私与安全性」中为「搜表情」允许辅助功能和录屏页**上方**的「屏幕与系统音频录制」。下方「仅系统音频」无需开启。回到应用点「重新检测」，按系统提示重新打开。
-3. **准备微信。** 登录中文 Mac 微信，使用深色模式。双击「文件传输助手」，让它保持独立窗口，先别最小化。实测版本为微信 4.1.1。
+3. **准备微信。** 登录中文 Mac 微信 4.1.1。双击「文件传输助手」，让它保持独立窗口，先别最小化。
 4. **打开飞书。** 在飞书电脑版（建议 7.27 及以上）和自己的聊天里点「＋ → 搜表情」。如果看不到入口，可尝试在应用启动页点「在飞书中打开」。
 
-**爱心看收藏，放大镜搜新表情。** 设置里可选每次载入 20、50 或 100 张收藏，选择会保留。取图时微信会短暂切到前台，等它自动返回再操作。单击图片发给自己，右键可预览。
+**爱心看收藏，放大镜搜新表情。** 设置里可选每次载入 20、50 或 100 张收藏，选择会保留。取图时微信会短暂切到前台，等它自动返回再操作。单击图片发给自己，右键可预览。切换外观后如果提示收藏变化，点爱心页的刷新图标。
 
-**升级到 1.5.8。** 已用同版的用户无需重装。旧版用户先在设置中退出搜表情，备份后在原位置替换应用。升级后系统可能要求重新授权。此版未发布自动更新清单，点「检查更新」不会安装此次体验版。
+**升级到 1.5.9。** 已用同版的用户无需重装。旧版用户先在设置中退出搜表情，备份后在原位置替换应用。升级后系统可能要求重新授权。此版未发布自动更新清单，点「检查更新」不会安装此次体验版。
 
 ## Windows 首次安装
 
