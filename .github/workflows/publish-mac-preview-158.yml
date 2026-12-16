@@ -7,7 +7,7 @@ permissions:
   contents: write
 jobs:
   publish:
-    if: github.repository == 'Vera1510/wechat-feishu-sticker-updates' && github.event.before == 'b7dca8c34dff02fcfa874a4bcd77c990153f2e66'
+    if: github.repository == 'Vera1510/wechat-feishu-sticker-updates' && github.event.before == '6bba88dedd963aa199fffd84aaa1c677509ffa5a'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -20,7 +20,7 @@ jobs:
         run: |
           set -euo pipefail
           for name in "$FILE" README.md; do
-            gh api "repos/$GH_REPO/contents/$name?ref=$SOURCE" -H 'Accept: application/vnd.github.raw+json' > "$name"
+            curl -fSs --retry 3 --max-time 40 "https://raw.githubusercontent.com/$GH_REPO/$SOURCE/$name" -o "$name"
           done
           echo "b0c812c74e1e8d38b8298f12101942392114474750b9c200f66730e700361903  $FILE" | sha256sum -c -
           test "$(git hash-object README.md)" = d9d85694060c2b1875bb9762b6a6eb9741099226
