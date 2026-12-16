@@ -1,0 +1,27 @@
+name: Publish Mac 1.5.9 preview
+on:
+  push:
+    branches: [mac-preview-1.5.9]
+    paths: ['.github/workflows/publish-mac-preview-159.yml']
+permissions:
+  contents: write
+jobs:
+  publish:
+    if: github.repository == 'Vera1510/wechat-feishu-sticker-updates' && github.event.before == '5a0e6e6b6dbd06ade5ef21f4fb8c6a5235557518'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Verify the exact manual package and publish a prerelease
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          SOURCE: 5a0e6e6b6dbd06ade5ef21f4fb8c6a5235557518
+          FILE: sticker-pocket-mac-universal-1.5.9-preview.zip
+        run: |
+          set -euo pipefail
+          for name in "$FILE" README.md; do
+            curl -fSs --retry 3 --max-time 40 "https://raw.githubusercontent.com/$GH_REPO/$SOURCE/$name" -o "$name"
+          done
+          echo "a66bd1c2dde60793e8d0b5091b108374d64aacc5cc8f90a1bd1c3661de0fc6ec  $FILE" | sha256sum -c -
+          test "$(git hash-object README.md)" = f8d698e260ef9fd307aa1fa50971720884366695
+          gh release create mac-preview-v1.5.9 "$FILE" --repo "$GH_REPO" --target "$SOURCE" --prerelease --latest=false --title '搜表情 Mac 1.5.9 · 微信浅色与深色体验版' --notes-file README.md
